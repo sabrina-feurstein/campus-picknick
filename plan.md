@@ -10,6 +10,8 @@
 - Schlafen
 - Essen
 - Trinken
+- Uno spielen
+- Essensschlacht
 
 ## Mitbringen
 - Picknickdecke
